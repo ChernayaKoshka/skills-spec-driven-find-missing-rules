@@ -13,5 +13,5 @@
 
 ## Added after the retro
 
-- **Gap number:** 2
-- **Requirement:** Partner's file layout
+- **Gap number:** 3
+- **Requirement:** Dependent eligibility
